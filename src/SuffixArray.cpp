@@ -219,29 +219,25 @@ void printIteration(int iteration, const vector<T> &inverse)
 vector<int> assignRanksByID(const vector<Suffix> &suf)
 {
       vector<int> r2(suf.size());
-  for (int i = 0; i < (int)suf.size(); i++)
-      r2[suf[i].id] = suf[i].newRank;
-  return r2;
-   
+      for (int i = 0; i < (int)suf.size(); i++)
+          r2[suf[i].id] = suf[i].newRank;
+      return r2;
 }
 
 vector<int> extractSA(const vector<int> &inverse)
 {
       vector<int> sa(inverse.size());
-  for (int i = 0; i < (int)inverse.size(); i++)
-      sa[inverse[i]] = i;
-  return sa;
-    
+      for (int i = 0; i < (int)inverse.size(); i++)
+          sa[inverse[i]] = i;
+      return sa;   
 }
 
 void printFinalSA(const vector<int> &sa)
 {
-
      cout << "Final SA: ";
- for (int x : sa)
-     cout << x << " ";
- cout << endl;
-    
+     for (int x : sa)
+         cout << x << " ";
+     cout << endl;
 }
 
 vector<int> buildSuffixArray(string s)
